@@ -1,0 +1,29 @@
+# Dependencies & build tools
+.tools/
+frontend/node_modules/
+frontend/dist/
+backend/__pycache__/
+*.pyc
+
+# Database (contains user data)
+backend/*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+
+# Env & secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Old versions
+versions/
+*.v1
